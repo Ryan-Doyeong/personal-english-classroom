@@ -62,8 +62,13 @@ body[data-size="xxl"] {
   box-sizing: border-box;
 }
 
+[hidden]:not([hidden="until-found"]) {
+  display: none !important;
+}
+
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
 }
 
 body {
@@ -507,13 +512,21 @@ body {
   width: 100%;
 }
 
-/* Panels Grid: shared cell so hidden="until-found" leaves zero gap */
+/* Panels Grid: shared cell so hidden="until-found" leaves zero gap and never occludes active panel */
 .panels-grid {
   display: grid;
+  align-items: start;
 }
 
 .panels-grid > [role="tabpanel"] {
   grid-area: 1 / 1;
+  position: relative;
+  z-index: 1;
+}
+
+.panels-grid > [role="tabpanel"][hidden] {
+  pointer-events: none;
+  z-index: 0;
 }
 
 .panel-inner {
