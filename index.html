@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <script>
+    try {
+      const savedScheme = localStorage.getItem('pec-color-scheme');
+      if (savedScheme === 'light' || savedScheme === 'dark') {
+        document.querySelector('meta[name="color-scheme"]').content = savedScheme;
+      }
+    } catch (_) {}
+  </script>
+  <meta name="theme-color" content="#1e4d45" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="English Class" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" href="./assets/icon.svg" type="image/svg+xml" />
+  <title>Personal English Classroom · Coach Sarah</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body data-size="lg">
+  <a class="skip-link" href="#main-content">Skip to lessons</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="./assets/icon.svg" alt="" width="36" height="36" class="brand-icon" />
+        <div>
+          <p class="eyebrow">Coach Sarah &middot; Daily Study Journal</p>
+          <h1 class="brand-title">Personal English Classroom</h1>
+        </div>
+      </div>
+
+      <div class="header-controls">
+        <label class="day-picker-wrap">
+          <span class="sr-only">Select class day</span>
+          <select id="day-select" class="select-control" aria-label="Select class day"></select>
+        </label>
+        <button type="button" id="open-settings-btn" class="btn btn-secondary" aria-label="Open display and speech settings">
+          <span aria-hidden="true">&#9881;</span>
+          <span>Settings</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container main-layout">
+    <!-- Hero Summary Card -->
+    <section class="hero-card" aria-labelledby="lesson-title">
+      <div class="hero-top">
+        <div class="hero-meta">
+          <span id="lesson-day-badge" class="badge badge-primary">Day 1</span>
+          <span id="lesson-date" class="meta-date"></span>
+        </div>
+        <div class="mastery-pill" aria-live="polite">
+          <span id="mastery-label">0 / 0 mastered</span>
+          <div class="progress-track" aria-hidden="true">
+            <div id="mastery-bar" class="progress-fill"></div>
+          </div>
+        </div>
+      </div>
+
+      <h2 id="lesson-title" class="hero-title">Loading classroom...</h2>
+      <p id="lesson-summary" class="hero-summary"></p>
+
+      <div id="featured-story-box" class="story-banner">
+        <div class="story-header">
+          <span class="story-eyebrow" id="story-title">Polished Story</span>
+          <div class="story-actions">
+            <button type="button" id="story-play-btn" class="btn btn-primary btn-sm">&#9654; Listen</button>
+            <button type="button" id="story-slow-btn" class="btn btn-secondary btn-sm">0.75x Slow</button>
+            <button type="button" id="story-chunk-btn" class="btn btn-secondary btn-sm">Show Chunks</button>
+            <button type="button" id="story-copy-btn" class="btn btn-ghost btn-sm">Copy</button>
+          </div>
+        </div>
+        <p id="story-full-text" class="readable-lead"></p>
+        <div id="story-chunks-box" class="chunks-wrap" hidden></div>
+      </div>
+    </section>
+
+    <!-- Search + Tabs Bar -->
+    <section class="workspace-controls" aria-label="Lesson navigation and search">
+      <div class="tabs-shell">
+        <div class="tablist" role="tablist" aria-label="Classroom sections">
+          <button type="button" role="tab" id="tab-upgrades" class="tab-btn" aria-selected="true" tabindex="0">
+            Expression Upgrades <span id="count-upgrades" class="tab-count">0</span>
+          </button>
+          <button type="button" role="tab" id="tab-vocab" class="tab-btn" aria-selected="false" tabindex="-1">
+            Vocabulary &amp; Idioms <span id="count-vocab" class="tab-count">0</span>
+          </button>
+          <button type="button" role="tab" id="tab-dialogue" class="tab-btn" aria-selected="false" tabindex="-1">
+            Full Dialogue <span id="count-dialogue" class="tab-count">0</span>
+          </button>
+          <button type="button" role="tab" id="tab-studio" class="tab-btn" aria-selected="false" tabindex="-1">
+            Live Practice Studio
+          </button>
+        </div>
+
+        <label class="search-wrap">
+          <span class="sr-only">Filter expressions and vocabulary</span>
+          <input id="search-input" type="search" class="search-input" placeholder="Search phrases, idioms, or words..." autocomplete="off" />
+        </label>
+      </div>
+
+      <!-- Tab Panels (no padding/bg on panel itself so hidden="until-found" renders cleanly) -->
+      <div class="panels-grid">
+        <div role="tabpanel" id="panel-upgrades" aria-labelledby="tab-upgrades">
+          <div class="panel-inner">
+            <div class="panel-toolbar">
+              <p class="panel-hint">Each line you spoke is paired with a natural replacement, 2&ndash;3 alternative phrasings, and audio playback.</p>
+              <label class="filter-toggle">
+                <input type="checkbox" id="only-unmastered" />
+                <span>Show only unmastered</span>
+              </label>
+            </div>
+            <div id="upgrades-list" class="card-stack"></div>
+          </div>
+        </div>
+
+        <div role="tabpanel" id="panel-vocab" aria-labelledby="tab-vocab" hidden="until-found">
+          <div class="panel-inner">
+            <p class="panel-hint">Key idioms, collocations, and pronunciation notes from today's conversation.</p>
+            <div id="vocab-list" class="vocab-grid"></div>
+          </div>
+        </div>
+
+        <div role="tabpanel" id="panel-dialogue" aria-labelledby="tab-dialogue" hidden="until-found">
+          <div class="panel-inner">
+            <div class="panel-toolbar">
+              <p class="panel-hint">Review what Sarah said and what you said, with inline natural upgrades.</p>
+              <div class="toolbar-actions">
+                <button type="button" id="play-dialogue-btn" class="btn btn-primary btn-sm">&#9654; Play Dialogue</button>
+                <button type="button" id="stop-speech-btn" class="btn btn-secondary btn-sm" hidden>&#9632; Stop Audio</button>
+                <button type="button" id="dialogue-order-btn" class="btn btn-secondary btn-sm">Chronological</button>
+                <button type="button" id="copy-dialogue-btn" class="btn btn-ghost btn-sm">Copy Script</button>
+              </div>
+            </div>
+            <div id="dialogue-list" class="chat-stack"></div>
+          </div>
+        </div>
+
+        <div role="tabpanel" id="panel-studio" aria-labelledby="tab-studio" hidden="until-found">
+          <div class="panel-inner studio-layout">
+            <!-- Shadowing & Speaking Card -->
+            <section class="studio-card" aria-labelledby="studio-heading">
+              <div class="studio-top">
+                <div>
+                  <p class="story-eyebrow">Browser Web Speech Practice</p>
+                  <h3 id="studio-heading" class="studio-title">Shadow, Speak &amp; Type Drill</h3>
+                </div>
+                <div class="deck-nav">
+                  <button type="button" id="deck-prev-btn" class="btn btn-secondary btn-sm" aria-label="Previous phrase">&larr; Prev</button>
+                  <span id="deck-counter" class="deck-counter">1 / 1</span>
+                  <button type="button" id="deck-next-btn" class="btn btn-secondary btn-sm" aria-label="Next phrase">Next &rarr;</button>
+                </div>
+              </div>
+
+              <div class="studio-original-wrap">
+                <span class="mini-label">Original</span>
+                <p id="studio-original" class="studio-original"></p>
+              </div>
+
+              <div class="studio-target-box">
+                <span class="mini-label accent">Repeat this natural phrase</span>
+                <p id="studio-target" class="readable-lead studio-target"></p>
+                <p id="studio-tip" class="studio-tip"></p>
+              </div>
+
+              <div class="studio-actions">
+                <button type="button" id="studio-listen-btn" class="btn btn-primary">&#9654; Listen</button>
+                <button type="button" id="studio-slow-btn" class="btn btn-secondary">0.75x Slow</button>
+                <button type="button" id="studio-mic-btn" class="btn btn-accent">&#127908; Speak &amp; Check</button>
+              </div>
+
+              <div id="mic-feedback" class="mic-feedback" aria-live="polite">
+                <p id="mic-status" class="mic-status">Click <strong>Speak &amp; Check</strong> and read the phrase out loud to check your match.</p>
+                <div id="mic-words" class="mic-words"></div>
+              </div>
+
+              <div class="typing-practice">
+                <label for="studio-type-input" class="mini-label">Or type to lock it into memory</label>
+                <input id="studio-type-input" type="text" class="text-input" placeholder="Type the natural phrase here..." autocomplete="off" />
+                <p id="studio-type-status" class="type-status" aria-live="polite">Match the target sentence word by word.</p>
+              </div>
+            </section>
+
+            <!-- Personal Daily Voice / Study Notes -->
+            <section class="studio-card" aria-labelledby="notes-heading">
+              <div class="studio-top">
+                <div>
+                  <p class="story-eyebrow">Saved on This Device</p>
+                  <h3 id="notes-heading" class="studio-title">My Daily Phrases for Coach Sarah</h3>
+                </div>
+                <button type="button" id="copy-notes-btn" class="btn btn-secondary btn-sm">Copy All for Sarah</button>
+              </div>
+
+              <p class="panel-hint">Record or type sentences you tried saying today so Sarah can turn them into tomorrow's lesson.</p>
+
+              <form id="note-form" class="note-form">
+                <label for="note-input" class="sr-only">Add a phrase or sentence you want to practice</label>
+                <textarea id="note-input" rows="3" class="textarea-input" placeholder="Speak with the mic or type a sentence you want Sarah to upgrade in our next class..."></textarea>
+                <div class="note-form-actions">
+                  <button type="button" id="note-mic-btn" class="btn btn-secondary btn-sm">&#127908; Dictate</button>
+                  <button type="submit" class="btn btn-primary btn-sm">Save Phrase</button>
+                </div>
+              </form>
+
+              <ul id="notes-list" class="notes-list"></ul>
+            </section>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p>Personal English Classroom &middot; Updated daily after each session with Coach Sarah. Free Web Speech API audio (no API key required).</p>
+  </footer>
+
+  <!-- Native Settings Modal Dialog -->
+  <dialog id="settings-dialog" closedby="any" aria-labelledby="settings-title">
+    <div class="dialog-body">
+      <div class="dialog-header">
+        <h1 id="settings-title" class="dialog-title">Classroom Settings</h1>
+        <form method="dialog">
+          <button type="submit" class="btn btn-ghost btn-sm" aria-label="Close settings">&times; Close</button>
+        </form>
+      </div>
+
+      <fieldset class="setting-group">
+        <legend class="setting-legend">Appearance</legend>
+        <div class="segmented" role="radiogroup" aria-label="Color theme">
+          <label class="seg-option">
+            <input type="radio" name="theme" value="system" checked />
+            <span id="theme-system-label">System</span>
+          </label>
+          <label class="seg-option">
+            <input type="radio" name="theme" value="light" />
+            <span>Light</span>
+          </label>
+          <label class="seg-option">
+            <input type="radio" name="theme" value="dark" />
+            <span>Dark</span>
+          </label>
+        </div>
+      </fieldset>
+
+      <fieldset class="setting-group">
+        <legend class="setting-legend">Reading Font Size</legend>
+        <div class="segmented" role="radiogroup" aria-label="Font size">
+          <label class="seg-option"><input type="radio" name="fontsize" value="base" /><span>A</span></label>
+          <label class="seg-option"><input type="radio" name="fontsize" value="lg" checked /><span>A+</span></label>
+          <label class="seg-option"><input type="radio" name="fontsize" value="xl" /><span>A++</span></label>
+          <label class="seg-option"><input type="radio" name="fontsize" value="xxl" /><span>A+++</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="setting-group">
+        <legend class="setting-legend">Speech Voice &amp; Speed</legend>
+        <label class="field-label">
+          <span>English Voice</span>
+          <select id="voice-select" class="select-control full-width"></select>
+        </label>
+        <label class="field-label">
+          <span>Playback Speed: <strong id="speed-readout">0.95x</strong></span>
+          <input id="speed-range" type="range" min="0.65" max="1.15" step="0.05" value="0.95" />
+        </label>
+        <button type="button" id="test-voice-btn" class="btn btn-secondary btn-sm">&#9654; Test Coach Sarah's Voice</button>
+      </fieldset>
+
+      <div class="dialog-footer">
+        <form method="dialog">
+          <button type="submit" class="btn btn-primary" autofocus>Done</button>
+        </form>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

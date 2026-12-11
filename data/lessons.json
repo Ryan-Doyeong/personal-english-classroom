@@ -1,0 +1,424 @@
+{
+  "coach": {
+    "name": "Sarah",
+    "role": "Personal English Coach"
+  },
+  "student": {
+    "name": "Ryan"
+  },
+  "lessons": [
+    {
+      "id": "2026-12-11",
+      "dayNumber": 1,
+      "date": "2026-12-11",
+      "displayDate": "December 11, 2026",
+      "title": "Birthday in Saigon & Getting Started",
+      "scenario": "Talking about birthday plans, resting at home, and setting up daily English practice",
+      "summary": "Our first full class together! We practiced talking about staying home when you aren't feeling well, asking for word meanings naturally, and sharing your birthday itinerary in Saigon (lunch at JW Marriott, dinner at Park Hyatt, then heading home).",
+      "featuredStory": {
+        "title": "Your Polished Birthday in Saigon Story",
+        "text": "Today is my birthday, and I have two big plans—one with a close friend who's like a brother to me, and one with my wife. For lunch, I booked a table at the JW Marriott in Saigon, and for dinner, I made a reservation at the Park Hyatt Saigon. After dinner, we'll just head home and relax.",
+        "chunks": [
+          "Today is my birthday,",
+          "and I have two big plans—",
+          "one with a close friend who's like a brother to me,",
+          "and one with my wife.",
+          "For lunch, I booked a table at the JW Marriott in Saigon,",
+          "and for dinner, I made a reservation at the Park Hyatt Saigon.",
+          "After dinner, we'll just head home and relax."
+        ]
+      },
+      "upgrades": [
+        {
+          "id": "u-01",
+          "original": "Today I had an appointment with my brother. He's not family, he's older than me.",
+          "natural": "Today I have plans with an older friend who's like a brother to me.",
+          "alternatives": [
+            {
+              "tone": "Casual",
+              "phrase": "I'm meeting up with a close older friend today—he's like a brother to me."
+            },
+            {
+              "tone": "Warm",
+              "phrase": "I'm getting together with an older friend who feels like family."
+            },
+            {
+              "tone": "Everyday",
+              "phrase": "I have plans to catch up with a close friend of mine who's older than me."
+            }
+          ],
+          "explanation": "Use 'have plans' or 'meet up with' for friends ('appointment' is for doctors, dentists, or business meetings). Adding 'who's like a brother to me' captures the warmth of Korean 'hyung' without sounding like biological family.",
+          "pronunciation": "Focus on linking 'who's like a' smoothly as one rhythm chunk."
+        },
+        {
+          "id": "u-02",
+          "original": "For lunch, I booked a lunch at JW Marriott in Saigon. And dinner, I booked at Park Hyatt Saigon.",
+          "natural": "For lunch, I booked a table at the JW Marriott in Saigon, and for dinner, I made a reservation at the Park Hyatt Saigon.",
+          "alternatives": [
+            {
+              "tone": "Casual",
+              "phrase": "We're having lunch at the JW Marriott and dinner at the Park Hyatt Saigon."
+            },
+            {
+              "tone": "Polished",
+              "phrase": "I've reserved a table for lunch at the JW Marriott and booked dinner at the Park Hyatt."
+            },
+            {
+              "tone": "Concise",
+              "phrase": "We have lunch reservations at the JW Marriott and dinner at the Park Hyatt."
+            }
+          ],
+          "explanation": "In English, you 'book a table' or 'make a reservation' rather than 'book a lunch'. Using 'the' before hotel names ('the JW Marriott', 'the Park Hyatt') also sounds natural.",
+          "pronunciation": "Stress 'res-er-VA-tion' on the third syllable."
+        },
+        {
+          "id": "u-03",
+          "original": "Come back home.",
+          "natural": "After dinner, we'll just head home and relax.",
+          "alternatives": [
+            {
+              "tone": "Casual",
+              "phrase": "We'll just head back home and call it a night."
+            },
+            {
+              "tone": "Warm",
+              "phrase": "After that, we're going straight home to wind down."
+            },
+            {
+              "tone": "Simple",
+              "phrase": "Then we'll go back home and get some rest."
+            }
+          ],
+          "explanation": "'Head home' or 'go home' sounds much more natural than 'come back home' when talking about going home later. 'Call it a night' is a great idiom for finishing your evening plans.",
+          "pronunciation": "Link 'head home' lightly—keep both words relaxed."
+        },
+        {
+          "id": "u-04",
+          "original": "Today I just stayed home because my body condition was not good enough to do any activity or workout today.",
+          "natural": "Today I just stayed home because I wasn't feeling well enough to do any activities or work out.",
+          "alternatives": [
+            {
+              "tone": "Casual",
+              "phrase": "I stayed in today because I wasn't feeling up to working out."
+            },
+            {
+              "tone": "Natural",
+              "phrase": "I took it easy at home today since I was feeling a bit under the weather."
+            },
+            {
+              "tone": "Direct",
+              "phrase": "I skipped my workout and stayed home because I wasn't feeling my best."
+            }
+          ],
+          "explanation": "Native speakers rarely say 'my body condition was not good'. Instead, use 'I wasn't feeling well', 'I wasn't feeling up to it', or 'under the weather'. Also avoid repeating 'today' at both the start and end.",
+          "pronunciation": "Use 'work out' (two words, verb) here, not 'workout' (noun)."
+        },
+        {
+          "id": "u-05",
+          "original": "What does it mean overwhelmed?",
+          "natural": "What does 'overwhelmed' mean?",
+          "alternatives": [
+            {
+              "tone": "Everyday",
+              "phrase": "Could you explain what 'overwhelmed' means?"
+            },
+            {
+              "tone": "Casual",
+              "phrase": "What do you mean by 'overwhelmed'?"
+            },
+            {
+              "tone": "Polite",
+              "phrase": "Could you tell me the meaning of 'overwhelmed'?"
+            }
+          ],
+          "explanation": "Place the word you're asking about right after 'What does' and finish with 'mean'. You nailed this pattern five times in a row during practice!",
+          "pronunciation": "Stress 'o-ver-WHELMED' on the last syllable, with a soft '-d' ending."
+        },
+        {
+          "id": "u-06",
+          "original": "Can you explain why this expression? How to come?",
+          "natural": "Can you explain where that expression comes from?",
+          "alternatives": [
+            {
+              "tone": "Curious",
+              "phrase": "Where does that phrase come from?"
+            },
+            {
+              "tone": "Natural",
+              "phrase": "What's the origin of that expression?"
+            },
+            {
+              "tone": "Casual",
+              "phrase": "How did that expression get started?"
+            }
+          ],
+          "explanation": "Whenever you hear a new idiom like 'on the edge of my seat', 'Where does that expression come from?' is the exact question native speakers use.",
+          "pronunciation": "Keep 'comes from' smooth—don't pause between them."
+        },
+        {
+          "id": "u-07",
+          "original": "So let me know if the most effective way to study English is conversation with you.",
+          "natural": "Do you think having conversations with you is the most effective way to study English?",
+          "alternatives": [
+            {
+              "tone": "Casual",
+              "phrase": "Is talking with you every day the best way to improve my English?"
+            },
+            {
+              "tone": "Clear",
+              "phrase": "Do you think daily conversation practice is the fastest way to get fluent?"
+            },
+            {
+              "tone": "Direct",
+              "phrase": "Would you say conversing with you is the most effective way to learn?"
+            }
+          ],
+          "explanation": "Use plural 'conversations' for ongoing regular practice (or 'a conversation' for a single chat). Don't drop the '-s'!",
+          "pronunciation": "Pronounce the final '-s' clearly in 'conver-SA-tions'."
+        },
+        {
+          "id": "u-08",
+          "original": "Please remember what I said and suggest me a better expression and sentence please.",
+          "natural": "Please keep track of what I say and suggest more natural expressions to me.",
+          "alternatives": [
+            {
+              "tone": "Casual",
+              "phrase": "Could you note down what I say and give me more natural ways to phrase it?"
+            },
+            {
+              "tone": "Classroom",
+              "phrase": "Please track my sentences and share better alternatives after we talk."
+            },
+            {
+              "tone": "Short",
+              "phrase": "Keep track of my lines and help me sound more natural."
+            }
+          ],
+          "explanation": "In English, 'suggest' takes 'to me' after the object ('suggest [something] to me'), never 'suggest me [something]'.",
+          "pronunciation": "Stress 'CON-fi-dence' on the first syllable and 'sug-GEST' on the second."
+        },
+        {
+          "id": "u-09",
+          "original": "Okay, can I fix your name? Okay, so your name is Sarah.",
+          "natural": "Can I give you a name? Okay, I'll call you Sarah.",
+          "alternatives": [
+            {
+              "tone": "Friendly",
+              "phrase": "Mind if I pick a name for you? Let's go with Sarah."
+            },
+            {
+              "tone": "Simple",
+              "phrase": "Can I name you Sarah?"
+            },
+            {
+              "tone": "Warm",
+              "phrase": "From now on, I'd like to call you Sarah."
+            }
+          ],
+          "explanation": "'Fix' means to repair something broken. When naming someone or something, use 'give you a name', 'pick a name', or 'call you'.",
+          "pronunciation": "Keep 'give you' light and linked."
+        },
+        {
+          "id": "u-10",
+          "original": "So I will check what I talked.",
+          "natural": "I'm going to review what we talked about.",
+          "alternatives": [
+            {
+              "tone": "Simple",
+              "phrase": "I'll check what I said earlier."
+            },
+            {
+              "tone": "Study",
+              "phrase": "Let me look over our conversation notes."
+            },
+            {
+              "tone": "Casual",
+              "phrase": "I want to review what we went over today."
+            }
+          ],
+          "explanation": "Use 'talk about [something]' (never 'what I talked' without 'about'), or simply say 'what I said'.",
+          "pronunciation": "Pronounce 'talked' with a clean '-t' sound at the end ('tawkt')."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "on the edge of my seat",
+          "partOfSpeech": "idiom",
+          "pronunciation": "on the EDJ of my SEET",
+          "meaning": "Very excited, curious, and eager to hear or see what happens next.",
+          "origin": "Comes from physically leaning forward on the very edge of your chair during a thrilling movie or story.",
+          "examples": [
+            "You've got me on the edge of my seat—where are you going for dinner?",
+            "The final episode kept us on the edge of our seats the whole time.",
+            "Tell me what happened next—I'm on the edge of my seat!"
+          ]
+        },
+        {
+          "term": "paying off",
+          "partOfSpeech": "phrasal verb",
+          "pronunciation": "PAY-ing OFF",
+          "meaning": "Producing good results after steady effort, time, or hard work.",
+          "origin": "Originally from finance (a good investment paying back profit), now used for any effort that brings visible success.",
+          "examples": [
+            "Daily practice is paying off as your fluency grows.",
+            "All your hard work in English class is really paying off.",
+            "Practicing for just 15 minutes a day will pay off fast."
+          ]
+        },
+        {
+          "term": "overwhelmed",
+          "partOfSpeech": "adjective",
+          "pronunciation": "o-ver-WHELMED",
+          "meaning": "Feeling like there is too much pressure, emotion, or work to handle comfortably at once.",
+          "origin": "Literally suggests being covered over by a huge wave ('whelm').",
+          "examples": [
+            "Take it one phrase at a time so you don't feel overwhelmed.",
+            "She felt overwhelmed by the number of messages waiting at work.",
+            "I was overwhelmed with gratitude for everyone's birthday wishes."
+          ]
+        },
+        {
+          "term": "gently build your confidence",
+          "partOfSpeech": "collocation",
+          "pronunciation": "JENT-lee bild yor CON-fi-dence",
+          "meaning": "Grow your self-assurance steadily and comfortably without stress or harsh pressure.",
+          "origin": "Combines 'gently' (calm, gradual) with 'build confidence' (strengthen trust in your own ability).",
+          "examples": [
+            "Short daily conversations gently build your confidence in speaking.",
+            "Shadowing one story a day is a great way to build confidence.",
+            "Stress the first syllable of CON-fi-dence."
+          ]
+        },
+        {
+          "term": "book a table / make a reservation",
+          "partOfSpeech": "collocation",
+          "pronunciation": "buk a TAY-bul / mayk a rez-er-VAY-shun",
+          "meaning": "Reserve a spot at a restaurant in advance for lunch or dinner.",
+          "origin": "Standard dining English—much more natural than saying 'book a lunch'.",
+          "examples": [
+            "I booked a table for two at the JW Marriott in Saigon.",
+            "Let's make a dinner reservation at the Park Hyatt for 7 PM.",
+            "Did you manage to book a table by the window?"
+          ]
+        },
+        {
+          "term": "call it a night / head home",
+          "partOfSpeech": "idiom / phrase",
+          "pronunciation": "kawl it a NYT / hed HOHM",
+          "meaning": "Decide to finish your evening activities and go home to rest.",
+          "origin": "Everyday conversational American English for wrapping up the day warmly.",
+          "examples": [
+            "After dinner, we'll just head home and relax.",
+            "It was a wonderful birthday, so let's call it a night.",
+            "I'm getting tired—I think I'll head home soon."
+          ]
+        },
+        {
+          "term": "tailored just for you",
+          "partOfSpeech": "phrase",
+          "pronunciation": "TAY-lerd just for YOO",
+          "meaning": "Customized specifically to fit your personal needs, goals, and style.",
+          "origin": "Comes from a tailor fitting a suit to one person's exact measurements.",
+          "examples": [
+            "Our English classroom is tailored just for you and your daily life.",
+            "She designed a workout plan tailored specifically to beginners."
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "You",
+          "time": "00:00",
+          "text": "This classroom is for English training."
+        },
+        {
+          "speaker": "Sarah",
+          "time": "00:00",
+          "text": "To support your English journey, I'll consistently suggest more natural phrasing."
+        },
+        {
+          "speaker": "You",
+          "time": "00:00",
+          "text": "Please remember what I said and suggest me a better expression and sentence please.",
+          "better": "Please keep track of what I say and suggest more natural expressions to me."
+        },
+        {
+          "speaker": "You",
+          "time": "00:01",
+          "text": "Today I just stayed home because my body condition was not good enough to do any activity or workout today.",
+          "better": "Today I just stayed home because I wasn't feeling well enough to do any activities or work out."
+        },
+        {
+          "speaker": "Sarah",
+          "time": "00:02",
+          "text": "To gently build your confidence, I'd love to hear more about how you spent your restful day."
+        },
+        {
+          "speaker": "You",
+          "time": "00:05",
+          "text": "What does it mean overwhelmed?",
+          "better": "What does 'overwhelmed' mean?"
+        },
+        {
+          "speaker": "Sarah",
+          "time": "00:05",
+          "text": "Feeling overwhelmed means feeling like demands or pressure exceed your ability to cope."
+        },
+        {
+          "speaker": "Sarah",
+          "time": "00:12",
+          "text": "Conversations are highly effective for building real-time fluency and natural rhythm."
+        },
+        {
+          "speaker": "Sarah",
+          "time": "00:16",
+          "text": "Daily practice is paying off as your fluency grows."
+        },
+        {
+          "speaker": "You",
+          "time": "10:11",
+          "text": "Okay, can I fix your name? Okay, so your name is Sarah.",
+          "better": "Can I give you a name? Okay, I'll call you Sarah."
+        },
+        {
+          "speaker": "Sarah",
+          "time": "10:11",
+          "text": "That works perfectly for me. I'm ready to keep guiding your English practice whenever you are."
+        },
+        {
+          "speaker": "You",
+          "time": "10:13",
+          "text": "So today's my birthday."
+        },
+        {
+          "speaker": "Sarah",
+          "time": "10:13",
+          "text": "Happy birthday! To celebrate your special day, I'll make sure our English practice today feels extra rewarding and tailored just for you."
+        },
+        {
+          "speaker": "You",
+          "time": "10:22",
+          "text": "Today is my birthday. I had two big appointments with my friend like a brother and my wife.",
+          "better": "Today is my birthday, and I have two big plans—one with a close friend who's like a brother to me, and one with my wife."
+        },
+        {
+          "speaker": "You",
+          "time": "10:23",
+          "text": "For lunch, I booked a lunch at JW Marriott in Saigon. And dinner, I booked at Park Hyatt Saigon.",
+          "better": "For lunch, I booked a table at the JW Marriott in Saigon, and for dinner, I made a reservation at the Park Hyatt Saigon."
+        },
+        {
+          "speaker": "Sarah",
+          "time": "10:23",
+          "text": "I'm on the edge of my seat—where are you headed after dinner to wrap up your celebration?"
+        },
+        {
+          "speaker": "You",
+          "time": "10:24",
+          "text": "Come back home.",
+          "better": "After dinner, we'll just head home and relax."
+        }
+      ]
+    }
+  ]
+}
