@@ -8,6 +8,404 @@
   },
   "lessons": [
     {
+      "id": "2026-12-12",
+      "dayNumber": 2,
+      "date": "2026-12-12",
+      "displayDate": "December 12, 2026",
+      "title": "Birthday Recap: JW Marriott & Square One",
+      "scenario": "Past-tense storytelling, rescheduling plans, dining reviews, and describing atmosphere",
+      "summary": "You shared your full birthday recap in Saigon—a rescheduled lunch buffet with Mr. Kim at the JW Marriott and a memorable dinner with your wife at Square One in the Park Hyatt Saigon, complete with a complimentary bottle of wine, strawberry birthday cake, colonial-style architecture, and photos.",
+      "featuredStory": {
+        "title": "Your Polished Birthday Recap Story",
+        "text": "For my birthday lunch yesterday, I met up with Mr. Kim, a close friend who's just one year older than me and like an older brother. We originally had plans for December 9th, but something came up on his schedule, so we pushed lunch back to the JW Marriott buffet—one of my favorite places in Saigon for its reasonable prices, great food, and service. For dinner, my wife and I went to Square One at the Park Hyatt Saigon. We went with a French sharing menu, and they treated us to a complimentary bottle of wine. Although the menu itself was nothing special, I ordered a strawberry birthday cake that wasn't overly sweet and shared the rest with our neighbors and staff. Most of all, I loved the Park Hyatt's unique colonial-style interior and paintings, and I got to take lots of great photos of my wife—it was such a wonderful evening.",
+        "chunks": [
+          "For my birthday lunch yesterday,",
+          "I met up with Mr. Kim, a close friend who's just one year older than me and like an older brother.",
+          "We originally had plans for December 9th, but something came up on his schedule,",
+          "so we pushed lunch back to the JW Marriott buffet—one of my favorite places in Saigon.",
+          "For dinner, my wife and I went to Square One at the Park Hyatt Saigon.",
+          "We went with a French sharing menu, and they treated us to a complimentary bottle of wine.",
+          "Although the menu itself was nothing special,",
+          "I ordered a strawberry birthday cake that wasn't overly sweet and shared the rest with our neighbors and staff.",
+          "I loved the Park Hyatt's unique colonial-style interior and paintings,",
+          "and I got to take lots of great photos of my wife—it was such a wonderful evening."
+        ]
+      },
+      "upgrades": [
+        {
+          "id": "u-01",
+          "original": "Please suggest me today's class. Which subject is good for me?",
+          "natural": "Could you suggest a topic for today's class? What would be a good focus for me?",
+          "alternatives": [
+            {
+              "tone": "Casual",
+              "phrase": "What should we talk about in today's class?"
+            },
+            {
+              "tone": "Polite",
+              "phrase": "Could you recommend a good topic for today's lesson?"
+            },
+            {
+              "tone": "Direct",
+              "phrase": "What topic do you think would help me most today?"
+            }
+          ],
+          "explanation": "Never put 'me' directly after 'suggest'—say 'suggest a topic' or 'suggest a topic to me'. Using 'topic' or 'focus' also sounds more natural than 'subject' for a conversation class.",
+          "pronunciation": "Link 'suggest a' smoothly ('suh-JEST-uh')."
+        },
+        {
+          "id": "u-02",
+          "original": "So you want to listen to my yesterday event, right? What does it mean polish your storytelling?",
+          "natural": "So you want to hear about my birthday yesterday, right? What does 'polish your storytelling' mean?",
+          "alternatives": [
+            {
+              "tone": "Casual",
+              "phrase": "You want to hear how yesterday went, right?"
+            },
+            {
+              "tone": "Curious",
+              "phrase": "Could you explain what 'polish your storytelling' means?"
+            },
+            {
+              "tone": "Natural",
+              "phrase": "So you'd like me to recap my birthday? What do you mean by 'polish your storytelling'?"
+            }
+          ],
+          "explanation": "Use 'hear about [something]' instead of 'listen to my yesterday event'. Keep our Day 1 question structure: 'What does [phrase] mean?'",
+          "pronunciation": "Stress 'PAW-lish' on the first syllable."
+        },
+        {
+          "id": "u-03",
+          "original": "I met with Mr. Kim, who is like my older brother, but we are friends. He's just older than me just one year.",
+          "natural": "I met up with Mr. Kim, a close friend who's just one year older than me and like an older brother.",
+          "alternatives": [
+            {
+              "tone": "Casual",
+              "phrase": "I grabbed lunch with Mr. Kim—he's a close friend who's a year older than me."
+            },
+            {
+              "tone": "Warm",
+              "phrase": "I met up with Mr. Kim; he's only a year older than me, and he's like a big brother."
+            },
+            {
+              "tone": "Simple",
+              "phrase": "I had lunch with Mr. Kim, a good friend who's one year older than I am."
+            }
+          ],
+          "explanation": "Put the age gap right before 'older than me' ('just one year older than me'). 'Met up with' sounds warmer and more social than 'met with' (which can sound like a work meeting).",
+          "pronunciation": "Say 'just one year older' in one smooth breath without repeating 'just'."
+        },
+        {
+          "id": "u-04",
+          "original": "Originally we had an appointment on 9th December, but he has some schedules, so he wanted to delay the lunch appointment.",
+          "natural": "Originally we had plans for December 9th, but something came up on his schedule, so he asked to push lunch back to yesterday.",
+          "alternatives": [
+            {
+              "tone": "Casual",
+              "phrase": "We were supposed to meet on the 9th, but something came up, so we rescheduled for yesterday."
+            },
+            {
+              "tone": "Everyday",
+              "phrase": "He had a conflict on December 9th, so we moved our lunch to my birthday instead."
+            },
+            {
+              "tone": "Polished",
+              "phrase": "Our lunch was originally set for the 9th, but we ended up pushing it back to yesterday."
+            }
+          ],
+          "explanation": "'Something came up' is the most natural way to explain an unexpected schedule conflict. Use 'push [lunch] back' or 'reschedule' instead of 'delay the appointment'.",
+          "pronunciation": "Keep 'something came up' crisp and connected ('came-up')."
+        },
+        {
+          "id": "u-05",
+          "original": "JW Marriott lunch buffet is one of my favorite place. Because the à la carte menu is actually I don't feel any interesting in F&B in Saigon.",
+          "natural": "The JW Marriott lunch buffet is one of my favorite places, whereas the à la carte menus in Saigon's F&B scene don't really excite me.",
+          "alternatives": [
+            {
+              "tone": "Casual",
+              "phrase": "The JW Marriott buffet is one of my go-to spots—honestly, the à la carte options in Saigon don't really interest me."
+            },
+            {
+              "tone": "Direct",
+              "phrase": "It's one of my favorite places for lunch because I don't find most à la carte menus here very interesting."
+            },
+            {
+              "tone": "Foodie",
+              "phrase": "I love the JW Marriott buffet for its reasonable prices and top-tier service; à la carte menus here rarely stand out to me."
+            }
+          ],
+          "explanation": "Always use plural after 'one of my...' ('one of my favorite places'). Instead of 'I don't feel any interesting', say 'don't really excite me' or 'I don't find them very interesting'. Great job using 'reasonable price', 'top-tier', and 'à la carte'!",
+          "pronunciation": "Pronounce the plural '-s' clearly in 'places' and 'menus'."
+        },
+        {
+          "id": "u-06",
+          "original": "That was awesome. I choosed a French share course, and they gave me one free bottle of wine.",
+          "natural": "It was awesome! We went with a French sharing menu, and they treated us to a complimentary bottle of wine.",
+          "alternatives": [
+            {
+              "tone": "Casual",
+              "phrase": "We ordered a French sharing course, and they gave us a bottle of wine on the house."
+            },
+            {
+              "tone": "Polished",
+              "phrase": "I chose a French tasting menu to share, and it came with a complimentary bottle of wine."
+            },
+            {
+              "tone": "Simple",
+              "phrase": "We picked the French sharing menu, and they included a free bottle of wine."
+            }
+          ],
+          "explanation": "The past tense of 'choose' is 'chose' (never 'choosed'). In fine dining, 'complimentary' or 'on the house' sounds much more natural than 'one free'.",
+          "pronunciation": "'Chose' rhymes with 'goes' (/tʃoʊz/). Stress 'com-pli-MEN-ta-ry'."
+        },
+        {
+          "id": "u-07",
+          "original": "Actually, the menu wasn't interesting to me as much. The menu was nothing special to me.",
+          "natural": "To be honest, the menu didn't really appeal to me—it was nothing special.",
+          "alternatives": [
+            {
+              "tone": "Idiom",
+              "phrase": "Honestly, the food wasn't quite my cup of tea."
+            },
+            {
+              "tone": "Dining",
+              "phrase": "The dishes were fine, though nothing really stood out."
+            },
+            {
+              "tone": "Casual",
+              "phrase": "To be honest, the menu didn't blow me away."
+            }
+          ],
+          "explanation": "'Nothing special' is already a great natural phrase! Remember 'menu' is singular ('the menu was', not 'the menu were').",
+          "pronunciation": "Link 'nothing special' naturally without over-pausing."
+        },
+        {
+          "id": "u-08",
+          "original": "I also ordered my birthday cake. The cake was strawberry cake, but the taste was not so sweet.",
+          "natural": "I also ordered a strawberry birthday cake, and it wasn't overly sweet—just the right amount of sweetness.",
+          "alternatives": [
+            {
+              "tone": "Positive",
+              "phrase": "We had a lightly sweet strawberry birthday cake, which was really nice."
+            },
+            {
+              "tone": "Casual",
+              "phrase": "I ordered a strawberry cake; it wasn't too sweet at all."
+            },
+            {
+              "tone": "If too mild",
+              "phrase": "The strawberry cake was a little mild—not quite sweet enough for my taste."
+            }
+          ],
+          "explanation": "In English, 'not overly sweet' or 'lightly sweet' makes it clear you mean it as a compliment (like Korean '안 달아서 맛있다').",
+          "pronunciation": "Keep 'overly sweet' smooth—stress 'OH-ver-lee'."
+        },
+        {
+          "id": "u-09",
+          "original": "But I couldn't eat much, and I shared this cake with my neighbors and some staff around me.",
+          "natural": "Since I couldn't finish it, I shared the rest of the cake with my neighbors and some of the staff.",
+          "alternatives": [
+            {
+              "tone": "Casual",
+              "phrase": "It was too much for us to eat, so we shared the leftover cake with our neighbors and the staff."
+            },
+            {
+              "tone": "Warm",
+              "phrase": "We couldn't eat all of it, so I passed slices out to our neighbors and nearby staff."
+            },
+            {
+              "tone": "Simple",
+              "phrase": "I couldn't eat much of it, so I shared the cake with my neighbors and the staff."
+            }
+          ],
+          "explanation": "'Couldn't finish it' and 'the rest of the cake' sound very natural when talking about sharing leftovers.",
+          "pronunciation": "Pronounce 'staff' clearly with an '-f' sound (not 'stap')."
+        },
+        {
+          "id": "u-10",
+          "original": "The restaurant name is the Square One in Park Hyatt Saigon. I had a awesome time... And I could take many photos of my wife. It was such a beautiful time.",
+          "natural": "The restaurant is called Square One at the Park Hyatt Saigon. I had an awesome time, and I got to take lots of great photos of my wife—it was such a wonderful evening.",
+          "alternatives": [
+            {
+              "tone": "Warm",
+              "phrase": "We dined at Square One in the Park Hyatt Saigon—it's gorgeous, and I took so many great photos of my wife."
+            },
+            {
+              "tone": "Polished",
+              "phrase": "I love Square One at the Park Hyatt for its unique colonial-style interior and paintings; we had a truly memorable evening."
+            },
+            {
+              "tone": "Casual",
+              "phrase": "We had an amazing time at Square One—the colonial interior is beautiful, and I got to snap tons of photos of my wife."
+            }
+          ],
+          "explanation": "Use 'is called [Name]', 'an awesome time' ('an' before vowels), 'got to take lots of photos' (warmer than 'could take'), and 'wonderful / memorable evening' (pair 'beautiful' with the place and 'wonderful' with the time).",
+          "pronunciation": "Pronounce 'Square' with a crisp 'skw-' sound (like 'skwair', not 'scare')."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "polish your storytelling",
+          "partOfSpeech": "phrase",
+          "pronunciation": "PAW-lish yor STOR-ee-tel-ing",
+          "meaning": "Smooth out rough spots in how you tell a story so it sounds clear, natural, and engaging.",
+          "origin": "Comes from physically polishing shoes or silver until the surface shines smoothly.",
+          "examples": [
+            "Recapping your week is a great way to polish your storytelling.",
+            "Let's polish this paragraph so it flows naturally."
+          ]
+        },
+        {
+          "term": "something came up",
+          "partOfSpeech": "idiom",
+          "pronunciation": "SUM-thing kaym UP",
+          "meaning": "An unexpected event or schedule conflict happened suddenly.",
+          "origin": "The most common polite way in English to explain why you need to change plans without oversharing.",
+          "examples": [
+            "We planned to meet on December 9th, but something came up on his schedule.",
+            "Sorry, something came up at work—can we push lunch back to Friday?"
+          ]
+        },
+        {
+          "term": "push [plans] back / reschedule",
+          "partOfSpeech": "phrasal verb / verb",
+          "pronunciation": "push BAK / ree-SKEJ-ool",
+          "meaning": "Move a planned meeting, lunch, or event to a later date or time.",
+          "origin": "Everyday natural alternative to 'delay an appointment' when talking about social plans.",
+          "examples": [
+            "He asked to push our lunch back to yesterday.",
+            "Let's reschedule our dinner for next week."
+          ]
+        },
+        {
+          "term": "top-tier",
+          "partOfSpeech": "adjective",
+          "pronunciation": "TOP-teer",
+          "meaning": "Among the very best in quality, service, or reputation.",
+          "origin": "Refers to the highest tier (level) in a ranking—you already used this naturally!",
+          "examples": [
+            "The JW Marriott lunch buffet is a top-tier spot in Saigon.",
+            "The hotel's service and interior design are truly top-tier."
+          ]
+        },
+        {
+          "term": "complimentary / on the house",
+          "partOfSpeech": "adjective / idiom",
+          "pronunciation": "kom-pluh-MEN-tuh-ree / on thuh HOWS",
+          "meaning": "Provided free of charge by a restaurant or hotel as a gesture of hospitality.",
+          "origin": "'Complimentary' is polite hospitality English; 'on the house' is warm and conversational ('the house' = the restaurant).",
+          "examples": [
+            "They treated us to a complimentary bottle of wine for my birthday.",
+            "The dessert was on the house because it was our anniversary."
+          ]
+        },
+        {
+          "term": "nothing special / not my cup of tea",
+          "partOfSpeech": "phrases / idiom",
+          "pronunciation": "NUTH-ing SPESH-ul / not my kup uv TEE",
+          "meaning": "Polite ways to say food or an experience was just okay or didn't match your personal taste.",
+          "origin": "Friendly, diplomatic expressions that sound much smoother than saying something wasn't good.",
+          "examples": [
+            "To be honest, the menu was nothing special, though the atmosphere was amazing.",
+            "Heavy French sauces aren't really my cup of tea."
+          ]
+        },
+        {
+          "term": "not overly sweet / lightly sweet",
+          "partOfSpeech": "phrases",
+          "pronunciation": "not OH-ver-lee sweet / LYT-lee sweet",
+          "meaning": "Having a balanced, gentle sweetness rather than tasting overly sugary (a compliment for desserts!).",
+          "origin": "The exact natural English equivalent of praising a cake for not being too sweet.",
+          "examples": [
+            "The strawberry birthday cake wasn't overly sweet—just the right amount.",
+            "I prefer lightly sweet pastries with my coffee."
+          ]
+        },
+        {
+          "term": "get to [do something]",
+          "partOfSpeech": "phrasal expression",
+          "pronunciation": "GET too",
+          "meaning": "Have the happy opportunity or chance to do something enjoyable.",
+          "origin": "Warmer and more appreciative than 'I could' when recounting a fun experience.",
+          "examples": [
+            "I got to take lots of great photos of my wife at the Park Hyatt.",
+            "I'm glad I got to celebrate my birthday with both my friend and my wife."
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "You",
+          "time": "10:47",
+          "text": "Please suggest me today's class. Which subject is good for me?",
+          "better": "Could you suggest a topic for today's class? What would be a good focus for me?"
+        },
+        {
+          "speaker": "Sarah",
+          "time": "10:48",
+          "text": "To keep building your fluency, I'd love to hear all about your birthday celebration and help you polish your storytelling."
+        },
+        {
+          "speaker": "You",
+          "time": "10:48",
+          "text": "What does it mean polish your storytelling?",
+          "better": "What does 'polish your storytelling' mean?"
+        },
+        {
+          "speaker": "Sarah",
+          "time": "10:48",
+          "text": "'Polish your storytelling' comes from polishing shoes or silver until they shine—it means smoothing out small rough spots so your story flows clearly and naturally."
+        },
+        {
+          "speaker": "You",
+          "time": "11:05",
+          "text": "I met with Mr. Kim, who is like my older brother, but we are friends. He's just older than me just one year.",
+          "better": "I met up with Mr. Kim, a close friend who's just one year older than me and like an older brother."
+        },
+        {
+          "speaker": "You",
+          "time": "11:05",
+          "text": "Originally we had an appointment on 9th December, but he has some schedules, so he wanted to delay the lunch appointment.",
+          "better": "Originally we had plans for December 9th, but something came up on his schedule, so he asked to push lunch back to yesterday."
+        },
+        {
+          "speaker": "You",
+          "time": "11:05",
+          "text": "JW Marriott lunch buffet is one of my favorite place. Quite a nice, reasonable price, good quality food, and nice service—top-tier restaurant in Saigon. Because the à la carte menu is actually I don't feel any interesting in F&B in Saigon.",
+          "better": "The JW Marriott lunch buffet is one of my favorite places—reasonable prices, great food, and top-tier service. Honestly, the à la carte menus in Saigon's F&B scene don't really excite me."
+        },
+        {
+          "speaker": "You",
+          "time": "11:07",
+          "text": "That was awesome. I choosed a French share course, and they gave me one free bottle of wine.",
+          "better": "It was awesome! We went with a French sharing menu, and they treated us to a complimentary bottle of wine."
+        },
+        {
+          "speaker": "Sarah",
+          "time": "11:08",
+          "text": "What was your favorite dish of the night—and did they surprise you with a birthday cake or dessert?"
+        },
+        {
+          "speaker": "You",
+          "time": "11:09",
+          "text": "The menu was nothing special to me, but I also ordered my birthday cake. The cake was strawberry cake, but the taste was not so sweet.",
+          "better": "To be honest, the menu was nothing special, though I also ordered a strawberry birthday cake that wasn't overly sweet."
+        },
+        {
+          "speaker": "You",
+          "time": "11:09",
+          "text": "But I couldn't eat much, and I shared this cake with my neighbors and some staff around me.",
+          "better": "Since I couldn't finish it, I shared the rest of the cake with my neighbors and some of the staff."
+        },
+        {
+          "speaker": "You",
+          "time": "11:10",
+          "text": "The restaurant name is the Square One in Park Hyatt Saigon. I love Park Hyatt Saigon because they have a very unique interior, like colonial style, and they have beautiful paintings all around the hotel. And I could take many photos of my wife. It was such a beautiful time.",
+          "better": "The restaurant is called Square One at the Park Hyatt Saigon. I love its unique colonial-style interior and the paintings all around the hotel, and I got to take lots of great photos of my wife—it was such a wonderful evening."
+        }
+      ]
+    },
+    {
       "id": "2026-12-11",
       "dayNumber": 1,
       "date": "2026-12-11",
