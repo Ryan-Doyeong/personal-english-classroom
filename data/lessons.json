@@ -12,18 +12,21 @@
       "dayNumber": 3,
       "date": "2026-12-13",
       "displayDate": "December 13, 2026",
-      "title": "Unwinding & Taking a Day for Myself",
-      "scenario": "Relaxing after busy events, enjoying good weather, and mastering 'unwind' & 'soak in'",
-      "summary": "With all the birthday celebrations wrapped up and lovely weather outside, we practiced talking about taking a day for yourself, mastering 'unwind' and 'soak in' (with the long O sound, rhyming with 'boat'), and asking to save expressions to your classroom board.",
+      "title": "Active Recall: Unwinding, Bangkok Perks & Christmas Vibes",
+      "scenario": "Practicing past vocabulary out loud — unwinding, soaking in vibes, hotel perks, rich desserts, and Christmas at Park Hyatt",
+      "summary": "An awesome active-recall speaking session! You practiced using your new expressions in real stories—unwinding with a massage, kicking off a Bangkok trip (fingers crossed for a complimentary room upgrade!), describing rich strawberry cake with tea to balance it out, and soaking in the Christmas decorations at the Park Hyatt Saigon.",
       "featuredStory": {
-        "title": "Your Polished Day 3 Reflection",
-        "text": "It's such a wonderful day with lovely weather, and now that all the events are finally wrapped up, I really want to take the day for myself. I'm going to unwind, recharge, and soak in every quiet moment.",
+        "title": "Your Polished Day 3 Story",
+        "text": "It's such a wonderful day, and now that all the birthday events are wrapped up, I'm going to unwind by getting a massage. Looking back at dinner at Square One in the Park Hyatt Saigon, I realized French food isn't really my cup of tea. I could tell the strawberry cake used premium ingredients—it wasn't overly sweet, but it was so rich that I needed a cup of tea to balance it out. Still, when I stepped into the lobby, it was already decorated for Christmas with a gorgeous tree, and I loved soaking in the Christmas vibe before heading home to get some rest.",
         "chunks": [
-          "It's such a wonderful day with lovely weather,",
-          "and now that all the events are finally wrapped up,",
-          "I really want to take the day for myself.",
-          "I'm going to unwind, recharge,",
-          "and soak in every quiet moment."
+          "It's such a wonderful day, and now that all the birthday events are wrapped up,",
+          "I'm going to unwind by getting a massage.",
+          "Looking back at dinner at Square One in the Park Hyatt Saigon,",
+          "I realized French food isn't really my cup of tea.",
+          "I could tell the strawberry cake used premium ingredients—",
+          "it wasn't overly sweet, but it was so rich that I needed a cup of tea to balance it out.",
+          "Still, when I stepped into the lobby, it was already decorated for Christmas with a gorgeous tree,",
+          "and I loved soaking in the Christmas vibe before heading home to get some rest."
         ]
       },
       "upgrades": [
@@ -71,27 +74,174 @@
         },
         {
           "id": "u-03",
-          "original": "What does it mean unwind and soak?",
-          "natural": "What do 'unwind' and 'soak in' mean?",
+          "original": "I'm going to unwind time to take a massage. And I want to soak this crazy vibing in the club.",
+          "natural": "I'm going to unwind by getting a massage. And I want to soak in this crazy vibe at the club.",
           "alternatives": [
             {
-              "tone": "Everyday",
-              "phrase": "Could you explain what 'unwind' and 'soak in' mean?"
-            },
-            {
               "tone": "Casual",
-              "phrase": "What do you mean by 'unwind' and 'soak in'?"
+              "phrase": "I'm going to get a massage today to unwind and recharge."
             },
             {
-              "tone": "Single word",
-              "phrase": "What does 'soak in' mean?"
+              "tone": "Nightlife",
+              "phrase": "I love soaking in the energetic vibe at a club."
+            },
+            {
+              "tone": "Hotel",
+              "phrase": "I love soaking in the relaxing atmosphere at JW Cafe."
             }
           ],
-          "explanation": "Use 'What do [A] and [B] mean?' (plural 'do' for two expressions) with 'mean' at the end.",
+          "explanation": "Use 'get a massage' (not 'take a massage'), keep 'in' with 'soak in', and use the noun 'vibe' (not 'vibing').",
           "pronunciation": "CRITICAL TIP: 'Soak' (s-o-a-k) rhymes with 'boat' and 'coat' (/soʊk/)—long O sound, NOT 'sock'!"
         },
         {
           "id": "u-04",
+          "original": "I'm preparing to kick off new traveling to Thailand, Bangkok.",
+          "natural": "I'm getting ready to kick off a new trip to Bangkok, Thailand.",
+          "alternatives": [
+            {
+              "tone": "Casual",
+              "phrase": "I'm about to kick off my trip to Bangkok!"
+            },
+            {
+              "tone": "Excited",
+              "phrase": "I can't wait to kick off our getaway to Bangkok, Thailand."
+            },
+            {
+              "tone": "Simple",
+              "phrase": "I'm getting ready for an upcoming trip to Bangkok, Thailand."
+            }
+          ],
+          "explanation": "Use 'a trip' (countable noun) instead of 'new traveling', and put the city before the country ('Bangkok, Thailand').",
+          "pronunciation": "Link 'kick off' smoothly ('kik-AWF')."
+        },
+        {
+          "id": "u-05",
+          "original": "I hope I have a free complimentary room upgrade. The breakfast is already included in my package.",
+          "natural": "I'm hoping for a complimentary room upgrade—fingers crossed! Breakfast is already included in my package.",
+          "alternatives": [
+            {
+              "tone": "Casual",
+              "phrase": "Fingers crossed we get a complimentary room upgrade as a perk!"
+            },
+            {
+              "tone": "Polite",
+              "phrase": "I'd love to get a complimentary room upgrade since breakfast is already included."
+            },
+            {
+              "tone": "Short",
+              "phrase": "Hoping for a complimentary room upgrade—fingers crossed!"
+            }
+          ],
+          "explanation": "'Complimentary' already means 'free', so skip 'free' before it. Great job using 'already included in my package' and 'fingers crossed'!",
+          "pronunciation": "Stress 'com-pli-MEN-ta-ry' (don't mix it up with 'contemporary')."
+        },
+        {
+          "id": "u-06",
+          "original": "Mr. Kim came up with some more schedule. So he asked me to push the schedule back to 11th December.",
+          "natural": "Something came up on Mr. Kim's schedule, so he asked me to push lunch back to December 11th.",
+          "alternatives": [
+            {
+              "tone": "Casual",
+              "phrase": "Something came up for Mr. Kim, so we pushed lunch back to December 11th."
+            },
+            {
+              "tone": "Everyday",
+              "phrase": "Mr. Kim had something come up, so he asked to reschedule for my birthday."
+            },
+            {
+              "tone": "Natural",
+              "phrase": "Something unexpected came up on his schedule, so we moved lunch to December 11th."
+            }
+          ],
+          "explanation": "Watch the difference: 'came up with' means invented an idea ('I came up with a plan'), whereas 'something came up' means an unexpected conflict appeared on someone's schedule.",
+          "pronunciation": "Keep 'something came up' connected ('came-UP')."
+        },
+        {
+          "id": "u-07",
+          "original": "According to the experience, I realized I really don't like French food.",
+          "natural": "From that experience, I realized French food isn't really my cup of tea.",
+          "alternatives": [
+            {
+              "tone": "Casual",
+              "phrase": "After trying it, I realized French cuisine isn't really for me."
+            },
+            {
+              "tone": "Direct",
+              "phrase": "Based on that dinner, I realized I'm not a big fan of French food."
+            },
+            {
+              "tone": "Polite",
+              "phrase": "From that experience, I learned that French cuisine isn't quite my style."
+            }
+          ],
+          "explanation": "Use 'From that experience' or 'After that experience' (use 'According to' for people, books, or reports). You nailed repeating 'French food isn't really my cup of tea'!",
+          "pronunciation": "Keep 'isn't really my cup of tea' smooth and relaxed."
+        },
+        {
+          "id": "u-08",
+          "original": "I could feel that they used very premium cream and ingredient. The taste is not overly sweet, but bland and quite heavy... I needed a cup of tea to eat the cake well.",
+          "natural": "I could tell they used premium cream and ingredients—it wasn't overly sweet, though it was a bit bland and so rich that I needed a cup of tea to balance it out.",
+          "alternatives": [
+            {
+              "tone": "Shorter",
+              "phrase": "The cake was so rich that I needed a cup of tea to wash it down."
+            },
+            {
+              "tone": "Foodie",
+              "phrase": "You could taste the premium ingredients, though it was rich enough that it really paired well with tea."
+            },
+            {
+              "tone": "Casual",
+              "phrase": "It used top-quality cream, but it was pretty rich, so I needed a cup of tea to balance it out."
+            }
+          ],
+          "explanation": "'Rich' is the exact English food word for 'heavy in a good, creamy way'. Use 'I could tell' (not 'I could feel'), plural 'ingredients', and 'balance it out' or 'wash it down' (not 'wash it out').",
+          "pronunciation": "Say 'wash it DOWN' (down into your stomach, not 'out')."
+        },
+        {
+          "id": "u-09",
+          "original": "I unwinded in Park Hyatt Saigon because Park Hyatt already ready for Christmas. Wonderful Christmas tree and decoration in the lobby. When I stepped in the hotel, I soaked in Christmas vibe.",
+          "natural": "I really unwound at the Park Hyatt Saigon because it was already decorated for Christmas with a gorgeous tree and decorations in the lobby. When I stepped into the hotel, I loved soaking in the Christmas vibe.",
+          "alternatives": [
+            {
+              "tone": "Warm",
+              "phrase": "I was able to unwind at the Park Hyatt—the lobby was already decked out for Christmas, and I soaked in the festive vibe."
+            },
+            {
+              "tone": "Casual",
+              "phrase": "The moment I stepped into the Park Hyatt lobby, I soaked in the Christmas decorations and immediately unwound."
+            },
+            {
+              "tone": "Simple",
+              "phrase": "The hotel was already decorated for Christmas, so I really enjoyed soaking in the holiday vibe."
+            }
+          ],
+          "explanation": "The past tense of 'unwind' is irregular: 'unwound' (never 'unwinded'). Say 'already decorated for Christmas' (avoid 'already ready'), plural 'decorations', and 'stepped into the hotel'.",
+          "pronunciation": "'Unwound' = un-WOWND (rhymes with 'found'). 'Soaked' = SOHKT (rhymes with 'joked', NOT 'socked')."
+        },
+        {
+          "id": "u-10",
+          "original": "After the dinner, we had to our home to take a rest. I was quite tired, so I couldn't say longer than I expect.",
+          "natural": "After dinner, we headed home to get some rest. I was feeling pretty tired, so I couldn't stay as long as I expected.",
+          "alternatives": [
+            {
+              "tone": "Casual",
+              "phrase": "After dinner, we decided to head home and call it a night—I got tired earlier than I expected."
+            },
+            {
+              "tone": "Warm",
+              "phrase": "We headed straight home to rest because I was running low on energy and couldn't stay as long as planned."
+            },
+            {
+              "tone": "Simple",
+              "phrase": "I felt quite tired after dinner, so we headed home earlier than expected."
+            }
+          ],
+          "explanation": "Use 'headed home' (no 'to our'), 'stay' (not 'say'), and 'as long as I expected' (past tense 'expected' with 'couldn't stay as long as...').",
+          "pronunciation": "Keep the '-t-' clear in 'stay' so it doesn't sound like 'say'."
+        },
+        {
+          "id": "u-11",
           "original": "Oh, it's great experience. Please let me remind it. Please write on our class board.",
           "natural": "Oh, that's a great expression! Please add it to our classroom board so I can review it.",
           "alternatives": [
@@ -105,58 +255,124 @@
             },
             {
               "tone": "Short",
-              "phrase": "Please add 'unwind' and 'soak in' to today's lesson."
+              "phrase": "Please add today's expressions to our English training board."
             }
           ],
-          "explanation": "Say 'expression' (phrase/wording) rather than 'experience' (event you lived through), and 'remind me of it' or 'so I can review it' rather than 'let me remind it'.",
-          "pronunciation": "Notice the difference: 'ex-PRESH-un' (expression) vs. 'ex-PEER-ee-ence' (experience)."
+          "explanation": "Say 'expression' (phrase/wording) rather than 'experience' (event you lived through), and 'so I can review it' instead of 'let me remind it'.",
+          "pronunciation": "'ex-PRESH-un' (expression) vs. 'ex-PEER-ee-ence' (experience)."
         }
       ],
       "vocabulary": [
         {
-          "term": "unwind",
-          "partOfSpeech": "verb",
-          "pronunciation": "un-WYND (rhymes with 'find')",
+          "term": "unwind / unwound",
+          "partOfSpeech": "verb (irregular past: unwound)",
+          "pronunciation": "un-WYND / un-WOWND",
           "meaning": "To relax and release tension or stress after a busy period of work or events.",
-          "origin": "Picture a tightly wound clock spring slowly loosening and relaxing.",
+          "origin": "Picture a tightly wound clock spring slowly loosening. Past tense is 'unwound' (not 'unwinded').",
           "examples": [
-            "After a busy birthday week, you really deserve to unwind.",
-            "I like to unwind with a cup of coffee and quiet music on Sunday morning.",
-            "Take the afternoon to unwind and recharge."
+            "I'm going to unwind by getting a massage today.",
+            "I really unwound at the Park Hyatt Saigon.",
+            "After a busy birthday week, you deserve to unwind."
           ]
         },
         {
-          "term": "soak in",
+          "term": "soak in / soaked in",
           "partOfSpeech": "phrasal verb",
-          "pronunciation": "SOHK in (long O, rhymes with 'boat' — NOT 'sock')",
-          "meaning": "To fully absorb and enjoy a peaceful moment, atmosphere, or feeling.",
+          "pronunciation": "SOHK in / SOHKT in (long O, rhymes with 'boat' — NOT 'sock')",
+          "meaning": "To fully absorb and enjoy a peaceful moment, atmosphere, or festive vibe.",
           "origin": "Like a sponge soaking up water—taking in all the good feelings around you.",
           "examples": [
-            "You deserve to unwind and soak in every moment of your day.",
-            "Let's sit outside and soak in the sunshine.",
-            "I just stood there for a minute to soak in the view."
+            "I loved soaking in the Christmas vibe in the Park Hyatt lobby.",
+            "I want to soak in this crazy vibe at the club.",
+            "Sit back and soak in every moment of your day."
           ]
         },
         {
-          "term": "wrapped up / behind us",
-          "partOfSpeech": "phrasal verb / phrase",
-          "pronunciation": "rapt UP / bee-HYND us",
-          "meaning": "Completely finished, especially after a busy stretch of events or tasks.",
-          "origin": "Everyday conversational way to express relief when big plans or projects are done.",
+          "term": "kick off",
+          "partOfSpeech": "phrasal verb",
+          "pronunciation": "kik AWF",
+          "meaning": "To start or begin an event, trip, or class in an energetic way.",
+          "origin": "Comes from the opening kickoff of a football or soccer match.",
           "examples": [
-            "Now that all the events are wrapped up, I can enjoy a quiet day.",
-            "It feels great to have that busy week behind us."
+            "Let's kick off today's English class!",
+            "I'm getting ready to kick off a new trip to Bangkok, Thailand."
           ]
         },
         {
-          "term": "take the day for myself",
+          "term": "perk",
+          "partOfSpeech": "noun",
+          "pronunciation": "purk",
+          "meaning": "An extra benefit, bonus, or special treat included with a job, hotel stay, or membership.",
+          "origin": "Short for 'perquisite'—very common in travel and hospitality.",
+          "examples": [
+            "A complimentary room upgrade is my favorite hotel perk.",
+            "Free breakfast and late checkout are great membership perks."
+          ]
+        },
+        {
+          "term": "fingers crossed",
+          "partOfSpeech": "idiom",
+          "pronunciation": "FING-gerz krawst",
+          "meaning": "Hoping for good luck or a happy outcome.",
+          "origin": "From the gesture of crossing your middle finger over your index finger for luck.",
+          "examples": [
+            "I'm hoping for a complimentary room upgrade—fingers crossed!",
+            "Fingers crossed we have sunny weather in Bangkok."
+          ]
+        },
+        {
+          "term": "rich (for food & desserts)",
+          "partOfSpeech": "adjective",
+          "pronunciation": "rich",
+          "meaning": "Full of heavy, creamy, buttery, or luxurious flavor—filling in a good way.",
+          "origin": "The exact natural foodie word when 'heavy' feels too negative.",
+          "examples": [
+            "The strawberry cake was made with premium cream and tasted quite rich.",
+            "This chocolate mousse is so rich that a few bites are enough."
+          ]
+        },
+        {
+          "term": "balance it out / wash it down",
+          "partOfSpeech": "phrasal verbs",
+          "pronunciation": "BAL-uns it owt / wash it DOWN",
+          "meaning": "Pair a drink with rich or heavy food so it tastes lighter and goes down comfortably.",
+          "origin": "Remember 'wash it DOWN' (not 'wash it out') when talking about drinking with food.",
+          "examples": [
+            "The cake was so rich that I needed a cup of tea to balance it out.",
+            "I ordered hot tea to wash down the heavy dinner."
+          ]
+        },
+        {
+          "term": "I could tell...",
           "partOfSpeech": "phrase",
-          "pronunciation": "tayk thuh day for my-SELF",
-          "meaning": "Dedicate a day to personal rest, hobbies, and recharging without obligations.",
-          "origin": "Natural, warm way to describe enjoying a relaxing solo day.",
+          "pronunciation": "eye kud TEL",
+          "meaning": "I could easily notice, sense, or recognize something from the clues or quality.",
+          "origin": "Much more natural than 'I could feel' when judging quality or noticing details.",
           "examples": [
-            "Today I'm going to take the day for myself and unwind.",
-            "Everyone needs to take a day for themselves once in a while."
+            "I could tell they used very high-quality cream and ingredients.",
+            "I could tell right away that the hotel was ready for Christmas."
+          ]
+        },
+        {
+          "term": "something came up vs. came up with",
+          "partOfSpeech": "phrasal verb pair",
+          "pronunciation": "SUM-thing kaym UP / kaym UP with",
+          "meaning": "'Something came up' = an unexpected schedule conflict appeared. 'Came up with' = invented an idea.",
+          "origin": "A classic English distinction worth keeping separate!",
+          "examples": [
+            "Something came up on Mr. Kim's schedule, so we pushed lunch back.",
+            "Sarah came up with a fun active-recall drill for today's class."
+          ]
+        },
+        {
+          "term": "From that experience",
+          "partOfSpeech": "transition phrase",
+          "pronunciation": "frum that ek-SPEER-ee-uns",
+          "meaning": "Based on what I personally experienced (more natural than 'According to the experience').",
+          "origin": "Use 'According to' for people, articles, or data—use 'From' or 'After' for your own experience.",
+          "examples": [
+            "From that experience, I realized French food isn't really my cup of tea.",
+            "From that trip, I learned to book restaurants in advance."
           ]
         }
       ],
@@ -166,11 +382,6 @@
           "time": "09:57",
           "text": "Today's a wonderful day. Nice weather. And after every event were finished.",
           "better": "It's such a wonderful day with great weather, and now that all the events are wrapped up, I can finally relax."
-        },
-        {
-          "speaker": "Sarah",
-          "time": "09:57",
-          "text": "It sounds like you're having a truly relaxing and enjoyable time."
         },
         {
           "speaker": "You",
@@ -185,20 +396,51 @@
         },
         {
           "speaker": "You",
-          "time": "09:58",
-          "text": "What does it mean unwind and soak? S-O-A-K.",
-          "better": "What do 'unwind' and 'soak in' mean?"
-        },
-        {
-          "speaker": "Sarah",
-          "time": "09:58",
-          "text": "Unwind means to relax and let go of stress, while soaking in a moment means to absorb the feeling completely—like a sponge taking in water."
+          "time": "10:02",
+          "text": "I'm going to unwind time to take a massage. And I want to soak this crazy vibing in the club.",
+          "better": "I'm going to unwind by getting a massage. And I want to soak in this crazy vibe at the club."
         },
         {
           "speaker": "You",
-          "time": "09:58",
-          "text": "Oh, it's great experience. Please let me remind it. Please write on our class board.",
-          "better": "Oh, that's a great expression! Please add it to our classroom board so I can review it."
+          "time": "10:04",
+          "text": "I'm preparing to kick off new traveling to Thailand, Bangkok. I hope I have a free complimentary room upgrade—fingers crossed!",
+          "better": "I'm getting ready to kick off a new trip to Bangkok, Thailand. I'm hoping for a complimentary room upgrade—fingers crossed!"
+        },
+        {
+          "speaker": "You",
+          "time": "10:05",
+          "text": "Mr. Kim came up with some more schedule. So he asked me to push the schedule back to 11th December.",
+          "better": "Something came up on Mr. Kim's schedule, so he asked me to push lunch back to December 11th."
+        },
+        {
+          "speaker": "You",
+          "time": "10:12",
+          "text": "They gave us complimentary birthday cake and house wine—included in my membership package. I chose the French sharing menu.",
+          "better": "They treated us to a complimentary birthday cake and house wine as part of my membership package, and I chose the French sharing menu."
+        },
+        {
+          "speaker": "You",
+          "time": "10:13",
+          "text": "According to the experience, I realized French food isn't really my cup of tea.",
+          "better": "From that experience, I realized French food isn't really my cup of tea."
+        },
+        {
+          "speaker": "You",
+          "time": "10:14",
+          "text": "I could feel they used premium cream and ingredient. Not overly sweet, but bland and quite heavy—I needed a cup of tea to eat the cake well.",
+          "better": "I could tell they used premium cream and ingredients—it wasn't overly sweet, though it was a bit bland and so rich that I needed a cup of tea to balance it out."
+        },
+        {
+          "speaker": "You",
+          "time": "10:17",
+          "text": "I unwinded in Park Hyatt Saigon because Park Hyatt already ready for Christmas. When I stepped in the hotel, I soaked in the Christmas vibe.",
+          "better": "I really unwound at the Park Hyatt Saigon because the lobby was already decorated for Christmas. When I stepped into the hotel, I loved soaking in the Christmas vibe."
+        },
+        {
+          "speaker": "You",
+          "time": "10:18",
+          "text": "After the dinner, we had to our home to take a rest. I was quite tired, so I couldn't say longer than I expect.",
+          "better": "After dinner, we headed home to get some rest. I was feeling pretty tired, so I couldn't stay as long as I expected."
         }
       ]
     },
