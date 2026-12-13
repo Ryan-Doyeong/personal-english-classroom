@@ -8,6 +8,201 @@
   },
   "lessons": [
     {
+      "id": "2026-12-13",
+      "dayNumber": 3,
+      "date": "2026-12-13",
+      "displayDate": "December 13, 2026",
+      "title": "Unwinding & Taking a Day for Myself",
+      "scenario": "Relaxing after busy events, enjoying good weather, and mastering 'unwind' & 'soak in'",
+      "summary": "With all the birthday celebrations wrapped up and lovely weather outside, we practiced talking about taking a day for yourself, mastering 'unwind' and 'soak in' (with the long O sound, rhyming with 'boat'), and asking to save expressions to your classroom board.",
+      "featuredStory": {
+        "title": "Your Polished Day 3 Reflection",
+        "text": "It's such a wonderful day with lovely weather, and now that all the events are finally wrapped up, I really want to take the day for myself. I'm going to unwind, recharge, and soak in every quiet moment.",
+        "chunks": [
+          "It's such a wonderful day with lovely weather,",
+          "and now that all the events are finally wrapped up,",
+          "I really want to take the day for myself.",
+          "I'm going to unwind, recharge,",
+          "and soak in every quiet moment."
+        ]
+      },
+      "upgrades": [
+        {
+          "id": "u-01",
+          "original": "Today's a wonderful day. Nice weather. And after every event were finished.",
+          "natural": "It's such a wonderful day with great weather, and now that all the events are wrapped up, I can finally relax.",
+          "alternatives": [
+            {
+              "tone": "Casual",
+              "phrase": "What a gorgeous day—the weather is amazing, and all the events are finally behind us."
+            },
+            {
+              "tone": "Warm",
+              "phrase": "Today is a wonderful day with nice weather, especially now that everything is over."
+            },
+            {
+              "tone": "Simple",
+              "phrase": "The weather is so nice today, and all our events are finally finished."
+            }
+          ],
+          "explanation": "'Every event' takes a singular verb ('every event is finished'), or even more naturally use 'all the events are finished / wrapped up / behind us'.",
+          "pronunciation": "Link 'wrapped up' cleanly ('rapt-UP')."
+        },
+        {
+          "id": "u-02",
+          "original": "Yes, today I really want to enjoy my days for me.",
+          "natural": "Today I really want to enjoy the day for myself.",
+          "alternatives": [
+            {
+              "tone": "Casual",
+              "phrase": "Today I just want to take the day for myself and unwind."
+            },
+            {
+              "tone": "Warm",
+              "phrase": "I really want to have a relaxing me-day and recharge."
+            },
+            {
+              "tone": "Natural",
+              "phrase": "I'm going to spend today just doing things I enjoy."
+            }
+          ],
+          "explanation": "Use singular 'the day' (since you're talking about today) and reflexive 'for myself' instead of 'for me'.",
+          "pronunciation": "Stress 'my-SELF' on the second syllable."
+        },
+        {
+          "id": "u-03",
+          "original": "What does it mean unwind and soak?",
+          "natural": "What do 'unwind' and 'soak in' mean?",
+          "alternatives": [
+            {
+              "tone": "Everyday",
+              "phrase": "Could you explain what 'unwind' and 'soak in' mean?"
+            },
+            {
+              "tone": "Casual",
+              "phrase": "What do you mean by 'unwind' and 'soak in'?"
+            },
+            {
+              "tone": "Single word",
+              "phrase": "What does 'soak in' mean?"
+            }
+          ],
+          "explanation": "Use 'What do [A] and [B] mean?' (plural 'do' for two expressions) with 'mean' at the end.",
+          "pronunciation": "CRITICAL TIP: 'Soak' (s-o-a-k) rhymes with 'boat' and 'coat' (/soʊk/)—long O sound, NOT 'sock'!"
+        },
+        {
+          "id": "u-04",
+          "original": "Oh, it's great experience. Please let me remind it. Please write on our class board.",
+          "natural": "Oh, that's a great expression! Please add it to our classroom board so I can review it.",
+          "alternatives": [
+            {
+              "tone": "Casual",
+              "phrase": "I love that expression—could you put it on our classroom board?"
+            },
+            {
+              "tone": "Study",
+              "phrase": "That's a great phrase! Please save it to our class board so I don't forget."
+            },
+            {
+              "tone": "Short",
+              "phrase": "Please add 'unwind' and 'soak in' to today's lesson."
+            }
+          ],
+          "explanation": "Say 'expression' (phrase/wording) rather than 'experience' (event you lived through), and 'remind me of it' or 'so I can review it' rather than 'let me remind it'.",
+          "pronunciation": "Notice the difference: 'ex-PRESH-un' (expression) vs. 'ex-PEER-ee-ence' (experience)."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "unwind",
+          "partOfSpeech": "verb",
+          "pronunciation": "un-WYND (rhymes with 'find')",
+          "meaning": "To relax and release tension or stress after a busy period of work or events.",
+          "origin": "Picture a tightly wound clock spring slowly loosening and relaxing.",
+          "examples": [
+            "After a busy birthday week, you really deserve to unwind.",
+            "I like to unwind with a cup of coffee and quiet music on Sunday morning.",
+            "Take the afternoon to unwind and recharge."
+          ]
+        },
+        {
+          "term": "soak in",
+          "partOfSpeech": "phrasal verb",
+          "pronunciation": "SOHK in (long O, rhymes with 'boat' — NOT 'sock')",
+          "meaning": "To fully absorb and enjoy a peaceful moment, atmosphere, or feeling.",
+          "origin": "Like a sponge soaking up water—taking in all the good feelings around you.",
+          "examples": [
+            "You deserve to unwind and soak in every moment of your day.",
+            "Let's sit outside and soak in the sunshine.",
+            "I just stood there for a minute to soak in the view."
+          ]
+        },
+        {
+          "term": "wrapped up / behind us",
+          "partOfSpeech": "phrasal verb / phrase",
+          "pronunciation": "rapt UP / bee-HYND us",
+          "meaning": "Completely finished, especially after a busy stretch of events or tasks.",
+          "origin": "Everyday conversational way to express relief when big plans or projects are done.",
+          "examples": [
+            "Now that all the events are wrapped up, I can enjoy a quiet day.",
+            "It feels great to have that busy week behind us."
+          ]
+        },
+        {
+          "term": "take the day for myself",
+          "partOfSpeech": "phrase",
+          "pronunciation": "tayk thuh day for my-SELF",
+          "meaning": "Dedicate a day to personal rest, hobbies, and recharging without obligations.",
+          "origin": "Natural, warm way to describe enjoying a relaxing solo day.",
+          "examples": [
+            "Today I'm going to take the day for myself and unwind.",
+            "Everyone needs to take a day for themselves once in a while."
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "You",
+          "time": "09:57",
+          "text": "Today's a wonderful day. Nice weather. And after every event were finished.",
+          "better": "It's such a wonderful day with great weather, and now that all the events are wrapped up, I can finally relax."
+        },
+        {
+          "speaker": "Sarah",
+          "time": "09:57",
+          "text": "It sounds like you're having a truly relaxing and enjoyable time."
+        },
+        {
+          "speaker": "You",
+          "time": "09:58",
+          "text": "Yes, today I really want to enjoy my days for me.",
+          "better": "Today I really want to enjoy the day for myself."
+        },
+        {
+          "speaker": "Sarah",
+          "time": "09:58",
+          "text": "You certainly deserve to unwind and soak in every moment of your day!"
+        },
+        {
+          "speaker": "You",
+          "time": "09:58",
+          "text": "What does it mean unwind and soak? S-O-A-K.",
+          "better": "What do 'unwind' and 'soak in' mean?"
+        },
+        {
+          "speaker": "Sarah",
+          "time": "09:58",
+          "text": "Unwind means to relax and let go of stress, while soaking in a moment means to absorb the feeling completely—like a sponge taking in water."
+        },
+        {
+          "speaker": "You",
+          "time": "09:58",
+          "text": "Oh, it's great experience. Please let me remind it. Please write on our class board.",
+          "better": "Oh, that's a great expression! Please add it to our classroom board so I can review it."
+        }
+      ]
+    },
+    {
       "id": "2026-12-12",
       "dayNumber": 2,
       "date": "2026-12-12",
