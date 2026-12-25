@@ -8,6 +8,400 @@
   },
   "lessons": [
     {
+      "id": "2026-12-25",
+      "dayNumber": 4,
+      "date": "2026-12-25",
+      "displayDate": "December 25, 2026",
+      "title": "Christmas in Vietnam & Chau's Wedding at Hotel Nikko",
+      "scenario": "Vietnamese wedding traditions, catching up with old motorbike buddies, and congratulating the groom",
+      "summary": "Merry Christmas! We started our new 3-step class flow (free chat → natural script & upgrades → role-play again) talking about Christmas in Vietnam and attending your friend Chau's wedding party at Hotel Nikko Saigon, reconnecting with old Triumph/Harley/BMW riding friends, and sharing warm wedding wishes.",
+      "featuredStory": {
+        "title": "Your Polished Christmas & Wedding Story (Role-Play Ready)",
+        "text": "I don't have special Christmas plans this year because today is my friend Chau's wedding party at Hotel Nikko Saigon. In Vietnam, couples often hold two separate wedding celebrations—one for the bride's side and one for the groom's side. Chau invited me to both the December 23rd and December 25th parties, and I decided to join today's dinner reception. I'm really looking forward to catching up with my old big-bike riding buddies from the Triumph, Harley-Davidson, and BMW scene. Even though there was a language barrier, we share fantastic memories. If they ask about riding, I'll tell them I've actually stepped away from the riding scene, and honestly, life couldn't be better. Most of all, Chau and his wife have been together for a long time and finally tied the knot—I'm so incredibly happy for them both!",
+        "chunks": [
+          "I don't have special Christmas plans this year",
+          "because today is my friend Chau's wedding party at Hotel Nikko Saigon.",
+          "In Vietnam, couples often hold two separate wedding celebrations—",
+          "one for the bride's side and one for the groom's side.",
+          "Chau invited me to both December 23rd and 25th, and I chose today's reception.",
+          "I'm looking forward to catching up with my old big-bike riding buddies.",
+          "Even though there was a language barrier, we share fantastic memories.",
+          "I've actually stepped away from the riding scene, and honestly, life couldn't be better.",
+          "Chau and his wife have been together for a long time and finally tied the knot—",
+          "I'm so incredibly happy for them both!"
+        ]
+      },
+      "upgrades": [
+        {
+          "id": "u-01",
+          "original": "Actually, I don't have any plan right now. Today is my friend's wedding day, so he invited me to his wedding party.",
+          "natural": "Actually, I don't have any special Christmas plans because today is my friend Chau's wedding, and he invited me to his reception.",
+          "alternatives": [
+            {
+              "tone": "Casual",
+              "phrase": "I don't have Christmas plans this year—I'm heading to my friend Chau's wedding party today."
+            },
+            {
+              "tone": "Warm",
+              "phrase": "Today is actually my friend's big day, so I'll be celebrating at his wedding reception."
+            },
+            {
+              "tone": "Simple",
+              "phrase": "I don't have any other plans today because I'm invited to my friend's wedding."
+            }
+          ],
+          "explanation": "Use plural 'any plans' (not 'any plan'). 'Wedding reception' is the natural English word for a wedding dinner party.",
+          "pronunciation": "Keep the plural '-s' clear in 'any plans'."
+        },
+        {
+          "id": "u-02",
+          "original": "In Vietnam, they have traditional wedding parties like two times. Each side, the wife's side and the husband's side.",
+          "natural": "In Vietnam, couples traditionally hold two separate wedding celebrations—one for the bride's side and one for the groom's side.",
+          "alternatives": [
+            {
+              "tone": "Casual",
+              "phrase": "In Vietnam, weddings usually have two parties: one hosted by the bride's family and one by the groom's."
+            },
+            {
+              "tone": "Clear",
+              "phrase": "Traditionally, Vietnamese couples celebrate twice—once on the bride's side and once on the groom's side."
+            },
+            {
+              "tone": "Everyday",
+              "phrase": "Here in Vietnam, it's common to have two separate wedding receptions for both families."
+            }
+          ],
+          "explanation": "At a wedding, use 'bride' and 'groom' (instead of 'wife' and 'husband'), and say 'two separate celebrations' or 'celebrate twice' instead of 'two times'.",
+          "pronunciation": "Say 'bride's side' and 'groom's side' with a clear possessive '-s'."
+        },
+        {
+          "id": "u-03",
+          "original": "Today is they have a wedding party in Saigon Hotel. The name is Nikko Hotel, so he invited me 23rd and 25th. So I have to choose which one, and I decide to join today's wedding party.",
+          "natural": "Today's wedding reception is at Hotel Nikko Saigon. He invited me to both December 23rd and 25th, so I had to pick one, and I decided to attend today's party.",
+          "alternatives": [
+            {
+              "tone": "Casual",
+              "phrase": "He invited me to the 23rd and the 25th at Hotel Nikko Saigon, so I chose to go to today's reception."
+            },
+            {
+              "tone": "Natural",
+              "phrase": "They already held the first celebration on the 23rd, and I'm attending tonight's wedding dinner at Hotel Nikko Saigon."
+            },
+            {
+              "tone": "Simple",
+              "phrase": "Since I had to choose between the two dates, I decided to go to today's party at Hotel Nikko."
+            }
+          ],
+          "explanation": "Use past tense ('had to pick', 'decided to attend') for a decision you already made, and 'attend' or 'go to' for a wedding party.",
+          "pronunciation": "Pronounce 'Hotel Nikko Saigon' cleanly—no need to say 'The name is...'."
+        },
+        {
+          "id": "u-04",
+          "original": "So I expect many my old friend I can meet. The old friend means like I was riding the motorbikes like Triumph, Harley Davidson, and BMW, like the big bike.",
+          "natural": "I expect to bump into a lot of old riding buddies—friends I used to ride big bikes like Triumphs, Harley-Davidsons, and BMWs with.",
+          "alternatives": [
+            {
+              "tone": "Casual",
+              "phrase": "I'm hoping to catch up with my old motorbike crew—we used to ride Triumphs, Harleys, and BMWs together."
+            },
+            {
+              "tone": "Warm",
+              "phrase": "I'll probably see a bunch of old friends from my big-bike riding days."
+            },
+            {
+              "tone": "Simple",
+              "phrase": "I'm looking forward to seeing my old motorcycle friends there."
+            }
+          ],
+          "explanation": "Use 'used to ride' for a past regular hobby, and 'a lot of my old friends' or 'old riding buddies' instead of 'many my old friend'.",
+          "pronunciation": "Watch 'riding' (RY-ding) vs. 'writing'—both sound close, so context like 'riding big bikes' makes it crystal clear."
+        },
+        {
+          "id": "u-05",
+          "original": "They are Vietnamese, so I had a language barrier. But I had a good memory with them.",
+          "natural": "Even though there was a language barrier, we share fantastic memories together.",
+          "alternatives": [
+            {
+              "tone": "Warm",
+              "phrase": "Despite the language barrier, I have so many great memories with them."
+            },
+            {
+              "tone": "Casual",
+              "phrase": "We didn't always speak the same language, but we had amazing times together."
+            },
+            {
+              "tone": "Simple",
+              "phrase": "Even with the language barrier, we made wonderful memories."
+            }
+          ],
+          "explanation": "Use plural 'good memories' / 'fantastic memories' (not singular 'a good memory') when talking about a whole friendship, and 'there was a language barrier' or 'despite the language barrier'.",
+          "pronunciation": "Stress 'BAR-ee-er' on the first syllable."
+        },
+        {
+          "id": "u-06",
+          "original": "As you know, I left motorbike scene anymore, so my life is now so wonderful and great.",
+          "natural": "I've actually stepped away from the riding scene, and honestly, life couldn't be better.",
+          "alternatives": [
+            {
+              "tone": "Casual",
+              "phrase": "I don't really ride anymore, and honestly, life has been amazing lately."
+            },
+            {
+              "tone": "Warm",
+              "phrase": "I've moved on from the motorbike scene, and I'm really loving this chapter of my life."
+            },
+            {
+              "tone": "Direct",
+              "phrase": "I stepped back from riding big bikes, and life couldn't be better right now."
+            }
+          ],
+          "explanation": "'Anymore' only goes with negative verbs ('I don't ride anymore'), not 'I left... anymore'. 'Stepped away from the riding scene' sounds super mature and natural!",
+          "pronunciation": "Link 'stepped away' smoothly ('stept-uh-WAY')."
+        },
+        {
+          "id": "u-07",
+          "original": "I've actually stepped away from the riding scene, but my life is couldn't be better.",
+          "natural": "I've actually stepped away from the riding scene, and honestly, life couldn't be better.",
+          "alternatives": [
+            {
+              "tone": "With 'my'",
+              "phrase": "I've stepped away from the riding scene, and my life couldn't be better."
+            },
+            {
+              "tone": "Casual",
+              "phrase": "I don't ride anymore, and things couldn't be going better."
+            },
+            {
+              "tone": "Warm",
+              "phrase": "Since stepping away from riding, life has never been better."
+            }
+          ],
+          "explanation": "Drop 'is' before 'couldn't'! 'Couldn't' is already a modal verb, so say 'life couldn't be better' (never 'life is couldn't be better'). Also use 'and' instead of 'but' since both parts are positive.",
+          "pronunciation": "Say 'LIFE KUD-unt bee BET-er' smoothly without inserting 'is'."
+        },
+        {
+          "id": "u-08",
+          "original": "I cannot speak English well, so I only speak in Vietnamese. But I think I can convey my feeling.",
+          "natural": "Even if we mostly speak in Vietnamese, I know I can still convey my feelings from the heart.",
+          "alternatives": [
+            {
+              "tone": "Warm",
+              "phrase": "Language doesn't get in the way—I know I can get my feelings across."
+            },
+            {
+              "tone": "Simple",
+              "phrase": "Even with a language barrier, I can definitely show how happy I am for him."
+            },
+            {
+              "tone": "Natural",
+              "phrase": "I may say it in Vietnamese, but I know he'll feel how genuinely happy I am."
+            }
+          ],
+          "explanation": "'Convey my feelings' (plural 'feelings') is a great elevated phrase! 'Get my feelings across' is the casual everyday equivalent.",
+          "pronunciation": "Stress 'con-VEY' on the second syllable and pronounce plural 'feelings'."
+        },
+        {
+          "id": "u-09",
+          "original": "I want to congratulate his wedding, because as I know, he and his wife, they have a long relationship. Finally, they get married. So I honestly, I really, really congratulate them.",
+          "natural": "I'm so happy for Chau and his wife—they've been together for a long time and finally tied the knot. I truly want to congratulate them on their wedding!",
+          "alternatives": [
+            {
+              "tone": "Warm (to Chau directly)",
+              "phrase": "I'm so incredibly happy for you both! You've built such a beautiful journey together, and I wish you a lifetime of joy."
+            },
+            {
+              "tone": "Casual",
+              "phrase": "Huge congratulations to you two—after all these years together, it's awesome to see you finally tie the knot!"
+            },
+            {
+              "tone": "Classic",
+              "phrase": "Congratulations on your wedding! Wishing you both endless happiness."
+            }
+          ],
+          "explanation": "Use 'congratulate [someone] ON [their wedding]' (not 'congratulate his wedding'). Use present perfect ('have been together for a long time') + past tense ('finally got married / tied the knot').",
+          "pronunciation": "Stress 'con-grat-u-LATE' on the last syllable."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "unfold",
+          "partOfSpeech": "verb",
+          "pronunciation": "un-FOHLD",
+          "meaning": "To happen, develop, or play out step by step over time.",
+          "origin": "Literally opening up a folded piece of paper or map so you can see the whole picture.",
+          "examples": [
+            "How do wedding celebrations usually unfold in Vietnam?",
+            "I'm excited to see how this new chapter of my life unfolds."
+          ]
+        },
+        {
+          "term": "circle (social circle)",
+          "partOfSpeech": "noun",
+          "pronunciation": "SUR-kul",
+          "meaning": "Your group of close friends, peers, or community.",
+          "origin": "Pictures the people gathered closely around you in life.",
+          "examples": [
+            "How do weddings usually unfold among your circle?",
+            "I'm looking forward to catching up with my old riding circle at Chau's wedding."
+          ]
+        },
+        {
+          "term": "It's been ages!",
+          "partOfSpeech": "greeting idiom",
+          "pronunciation": "its bin AY-jiz",
+          "meaning": "A warm, enthusiastic way to say 'It's been such a long time since we last met!'",
+          "origin": "Everyday conversational alternative to 'Long time no see'.",
+          "examples": [
+            "Hey! It's been ages! What have you been up to lately?",
+            "It's been ages since we went on a big-bike ride together!"
+          ]
+        },
+        {
+          "term": "What have you been up to lately?",
+          "partOfSpeech": "conversation starter",
+          "pronunciation": "wut hav yoo bin UP too LAYT-lee",
+          "meaning": "A friendly, natural way to ask an old friend what's new in their life.",
+          "origin": "Instantly opens the door for catching up without sounding stiff.",
+          "examples": [
+            "Hey! It's been ages! What have you been up to lately?",
+            "Have you been on any great rides recently?"
+          ]
+        },
+        {
+          "term": "step away from",
+          "partOfSpeech": "phrasal verb",
+          "pronunciation": "step uh-WAY frum",
+          "meaning": "To intentionally pause, leave, or move on from a hobby, role, or scene.",
+          "origin": "Sounds calmer and more mature than 'quit' or 'left'.",
+          "examples": [
+            "I've actually stepped away from the riding scene.",
+            "Sometimes it feels great to step away from busy routines and focus on family."
+          ]
+        },
+        {
+          "term": "life couldn't be better",
+          "partOfSpeech": "idiom",
+          "pronunciation": "lyf KUD-unt bee BET-er",
+          "meaning": "Life is going wonderfully right now—I'm truly happy and content.",
+          "origin": "Remember: NO 'is' before 'couldn't'! Say 'life couldn't be better'.",
+          "examples": [
+            "I've stepped away from the riding scene, and honestly, life couldn't be better.",
+            "Since moving to this chapter, life couldn't be better."
+          ]
+        },
+        {
+          "term": "tie the knot",
+          "partOfSpeech": "idiom",
+          "pronunciation": "ty thuh NOT",
+          "meaning": "To get married.",
+          "origin": "Comes from traditional handfasting ceremonies where a couple's hands were literally tied together with a ribbon or cord.",
+          "examples": [
+            "Chau and his wife have been together for years and finally tied the knot!",
+            "Huge congratulations on tying the knot!"
+          ]
+        },
+        {
+          "term": "convey my feelings",
+          "partOfSpeech": "collocation",
+          "pronunciation": "kun-VAY my FEE-lingz",
+          "meaning": "To clearly communicate or express what you truly feel in your heart.",
+          "origin": "Use plural 'feelings' (or casually say 'get my feelings across').",
+          "examples": [
+            "Even with a language barrier, I know I can convey my feelings to Chau.",
+            "A warm hug can convey your feelings better than words."
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "You",
+          "time": "11:33",
+          "text": "So, let's talk about Christmas in Vietnam."
+        },
+        {
+          "speaker": "Sarah",
+          "time": "11:33",
+          "text": "It's a surprisingly festive season there! While it isn't a traditional public holiday, major cities go all out with stunning street decorations, and many locals love dining out. How do you usually spend the holiday season there?"
+        },
+        {
+          "speaker": "You",
+          "time": "11:34",
+          "text": "Actually, I don't have any plan right now. Today is my friend's wedding day, so he invited me to his wedding party.",
+          "better": "Actually, I don't have any special Christmas plans because today is my friend Chau's wedding, and he invited me to his reception."
+        },
+        {
+          "speaker": "Sarah",
+          "time": "11:34",
+          "text": "That sounds like a wonderful celebration! How do wedding celebrations usually unfold among your circle, and are you looking forward to catching up with mutual friends there?"
+        },
+        {
+          "speaker": "You",
+          "time": "11:34",
+          "text": "What do you mean unfold among your circle?"
+        },
+        {
+          "speaker": "Sarah",
+          "time": "11:34",
+          "text": "'Unfold' means how things proceed, and your 'circle' refers to your friends and social network. Are weddings in your area usually big, formal gatherings, or more intimate parties?"
+        },
+        {
+          "speaker": "You",
+          "time": "11:34",
+          "text": "In Vietnam, they have traditional wedding parties like two times—each side, the wife's side and the husband's side.",
+          "better": "In Vietnam, couples traditionally hold two separate wedding celebrations—one for the bride's side and one for the groom's side."
+        },
+        {
+          "speaker": "Sarah",
+          "time": "11:35",
+          "text": "That's a fascinating tradition! Is the party you're attending today one of those specific side celebrations, or the main event?"
+        },
+        {
+          "speaker": "You",
+          "time": "11:35",
+          "text": "They already had a big wedding celebration on December 23rd, and today they have a wedding party at Nikko Hotel in Saigon. I decided to join today's party, and I expect to meet many old friends I used to ride big bikes like Triumph, Harley-Davidson, and BMW with. Even with a language barrier, I had a good memory with them.",
+          "better": "They already held the first celebration on the 23rd, so I decided to attend today's reception at Hotel Nikko Saigon. I'm hoping to catch up with my old Triumph, Harley-Davidson, and BMW riding buddies—even though there was a language barrier, we share fantastic memories."
+        },
+        {
+          "speaker": "Sarah",
+          "time": "11:36",
+          "text": "To get the conversation flowing with your riding buddies, you could ask, 'What have you been up to lately?' or 'Have you been on any great rides recently?' Let's role-play! Hey! It's been ages! What have you been up to lately? Have you been out on any great rides with the big bike recently?"
+        },
+        {
+          "speaker": "You",
+          "time": "11:37",
+          "text": "As you know, I left motorbike scene anymore, so my life is now so wonderful and great.",
+          "better": "I've actually stepped away from the riding scene, and honestly, life couldn't be better."
+        },
+        {
+          "speaker": "Sarah",
+          "time": "11:38",
+          "text": "Let's try it again! It's been ages! Have you been out on any great rides with the big bike recently?"
+        },
+        {
+          "speaker": "You",
+          "time": "11:38",
+          "text": "I've actually stepped away from the riding scene, but my life is couldn't be better.",
+          "better": "I've actually stepped away from the riding scene, and honestly, life couldn't be better."
+        },
+        {
+          "speaker": "Sarah",
+          "time": "11:38",
+          "text": "Since you're catching up with Chau at the party, how would you congratulate him on this big day?"
+        },
+        {
+          "speaker": "You",
+          "time": "11:39",
+          "text": "Even though we speak in Vietnamese, I think I can convey my feeling. I want to congratulate his wedding, because he and his wife have a long relationship and finally they get married.",
+          "better": "Even if we speak in Vietnamese, I know I can convey my feelings. Chau and his wife have been together for a long time and finally tied the knot—I'm so happy for them both!"
+        },
+        {
+          "speaker": "Sarah",
+          "time": "11:39",
+          "text": "You can give him a warm hug and say, 'I'm so incredibly happy for you both! You've built such a beautiful journey together, and I wish you a lifetime of joy'—and follow it with a heartfelt 'Chúc mừng hạnh phúc!'"
+        }
+      ]
+    },
+    {
       "id": "2026-12-13",
       "dayNumber": 3,
       "date": "2026-12-13",
